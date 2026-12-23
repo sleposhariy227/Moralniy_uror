@@ -1,2 +1,0 @@
-# Moralniy_uror
-Pupa
